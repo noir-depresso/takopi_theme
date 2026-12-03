@@ -1,0 +1,22 @@
+# Local shell state
+fish/fish_variables
+fish/fish_history
+
+# Credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Local configuration
+*.local
+*.local.lua
+*.local.conf
+
+# Temporary files
+*.log
+*.swp
+*.bak
+.cache/
+
+*.backup

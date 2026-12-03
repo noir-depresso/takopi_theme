@@ -1,0 +1,61 @@
+# TAKOPI NOIR -- Ghostty
+# Built for a black-and-white anime wallpaper under a translucent terminal.
+# This file replaces the COLORS section of ~/.config/ghostty/config.
+
+# Keep your preferred cell sizing and GTK behavior
+adjust-cell-width = 10%
+gtk-titlebar-hide-when-maximized = true
+
+# Base: ink black and clear ivory
+background = #101011
+foreground = #FAF7F4
+background-opacity = 0.82
+
+# Cursor: a little pinker than the previous #E8CFD5,
+# but deliberately lighter than the regular Takopi pink.
+cursor-color = #F1BED0
+cursor-text = #101011
+
+# Selection: subtle rose-charcoal
+selection-background = #503A48
+selection-foreground = #FAF7F4
+
+# ANSI colors: intentionally NOT a traditional rainbow.
+# These names describe slot conventions, not required hues.
+# Dark gray pair
+palette = 0=#242124
+palette = 8=#676166
+
+# Red -> rose / urgent rose
+palette = 1=#C77986
+palette = 9=#FF708D
+
+# Green -> slate-neutral / brighter slate (no green cast)
+palette = 2=#8D9DA0
+palette = 10=#9FBDC4
+
+# Yellow -> rose-gray / pale rose (no yellow)
+palette = 3=#BBAEB7
+palette = 11=#E6C9D3
+
+# Blue -> muted teal / clear blue status
+palette = 4=#89ADB7
+palette = 12=#A4C9DE
+
+# Magenta -> pink / lighter pink
+palette = 5=#DCA6BC
+palette = 13=#EDBBD0
+
+# Cyan -> slate blue / light mist blue
+palette = 6=#7F99A4
+palette = 14=#BBD4DD
+
+# White -> supporting white / bright primary white
+palette = 7=#C8C0C9
+palette = 15=#FAF7F4
+
+gtk-single-instance = true
+quit-after-last-window-closed = false
+
+custom-shader = cursor-shaders/ghostty/cursor_tail.glsl
+custom-shader-animation = true
